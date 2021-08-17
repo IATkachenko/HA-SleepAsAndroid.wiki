@@ -8,5 +8,5 @@ To configure SleepAsAndroid for working with this integration:
  Then:
  * Enable it
  * URL is a URL for your MQTT server. It should look like `tcp:///mqtt_user:mqtt_password@mqtt_host:mqtt_port`
- * Topic is a topic name where the application will publish events. MUST be a subtopic in **Root topic** from integration settings. Topic name will be used as a suffix for the default device name in HomeAssistant
+ * Topic is a topic name where the application will publish events. MUST be related to **Topic template** from integration settings.
  * Client ID is any ID. It is not used by integration and is not published to MQTT (now).
