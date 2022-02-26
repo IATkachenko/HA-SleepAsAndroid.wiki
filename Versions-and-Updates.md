@@ -1,5 +1,7 @@
 # Home Assistant version
- * versions before `2021.07` is not supported since `v1.4.0`
+ * version `2022.3` is supported since `v1.8.1`;
+ * versions from `2021.07` to `2022.3` is supported by `v1.8.0` and below;
+ * versions before `2021.07` is not supported since `v1.4.0`.
 
 # Integration version
 You should not have any issues while updating at time of release. But if you have very old integration version you should follow upgrade path below:
