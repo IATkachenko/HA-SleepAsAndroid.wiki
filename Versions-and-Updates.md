@@ -1,5 +1,5 @@
 # Home Assistant version
- * version `2022.3` is supported since `v1.8.1`;
+ * version `2022.3` and above is supported since `v1.8.1`;
  * versions from `2021.07` to `2022.3` is supported by `v1.8.0` and below;
  * versions before `2021.07` is not supported since `v1.4.0`.
 
